@@ -1,0 +1,27 @@
+Acta — Daily Standups · Sprint 1
+Daily #01 — 12/05/2026 · Mañana · 15 min
+Isabella revisó los primeros mockups de login y dashboard, validando que cumplieran con los criterios de aceptación. Samuel Ladino facilitó la reunión de planificación diaria, asegurando que las tareas estuvieran alineadas con el backlog y resolviendo un bloqueo relacionado con permisos de escritura en el repositorio. Miguel Ángel (Castrillón) comenzó a levantar la base del catálogo de insumos. Juan Manuel (Mono) configuró el dashboard del gestor de citas. Julian Garcés trabajó en la estructura inicial del dashboard médico. Juan Camilo inició el diseño del formulario de login y registro de paciente.
+Bloqueo resuelto: Samuel gestionó permisos de escritura en el repositorio con apoyo de Isabella.
+
+Daily #02 — 13/05/2026 · Mañana · 15 min
+Isabella validó los mockups de login y dashboard y se enfocó en revisar la historia clínica contra los requisitos funcionales. Samuel coordinó el daily y verificó dependencias entre módulos, además de organizar una retrospectiva corta para mejorar la comunicación. Miguel Ángel avanzó en el registro de entrada de insumos. Juan Manuel configuró el flujo de agendar cita. Julian Garcés implementó la primera versión de la historia clínica con anamnesis y diagnóstico CIE-10. Juan Camilo trabajó en el dashboard del paciente mostrando citas próximas y notificaciones.
+Sin bloqueos registrados.
+
+Daily #03 — 14/05/2026 · Mañana · 15 min
+Isabella revisó los mockups de citas y formulación, asegurando consistencia visual. Samuel lideró la sesión de Planning Poker para estimar nuevas historias. Miguel Ángel configuró el despacho de insumos hacia quirófanos y laboratorios. Juan Manuel implementó el formulario de editar y reprogramar cita, unificando el flujo con el paciente. Julian Garcés creó el módulo de formulación electrónica. Juan Camilo trabajó en el flujo de solicitar cita médica, incluyendo especialidad, ciudad y hospital.
+Sin bloqueos registrados.
+
+Daily #04 — 15/05/2026 · Mañana · 15 min
+Isabella validó que las órdenes de laboratorio cumplieran con los requisitos funcionales. Samuel organizó el daily y verificó dependencias entre frontend y backend. Miguel Ángel configuró las alertas de stock mínimo. Juan Manuel implementó el flujo de cancelar cita con motivo obligatorio. Julian Garcés integró las órdenes de laboratorio desde el catálogo. Juan Camilo añadió el historial de citas, mostrando pasadas y futuras con su estado.
+Sin bloqueos registrados.
+
+Daily #05 — 16/05/2026 · Mañana · 15 min
+Isabella revisó la consistencia de los mockups de check-in y signos vitales. Samuel facilitó la sesión de Sprint Review con el equipo. Miguel Ángel avanzó en la gestión de proveedores con CRUD completo. Juan Manuel configuró el check-in de paciente para confirmar llegada a la sede. Julian Garcés añadió el registro de signos vitales con visualización de tendencias. Juan Camilo trabajó en el módulo de cancelar y reprogramar cita con formulario unificado.
+Sin bloqueos registrados.
+
+Daily #06 — 17/05/2026 · Mañana · 15 min
+Isabella consolidó la validación final de todos los mockups antes de subirlos al documento. Samuel dirigió la Sprint Retrospective, identificando mejoras para el próximo sprint. Miguel Ángel cerró el dashboard del administrador de almacén con stock crítico y alertas de vencimiento. Juan Manuel completó la consulta de disponibilidad médica por especialidad y médico. Julian Garcés implementó la alerta de alergias visible al abrir la formulación. Juan Camilo finalizó el perfil del paciente con datos personales, alergias y EPS asignada.
+Sin bloqueos registrados.
+
+📌 Elaborado por: Samuel Ladino — Scrum Master  
+📌 Proyecto: AURA — Sistema de Gestión Hospitalaria · UAM 2026
