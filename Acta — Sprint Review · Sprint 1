@@ -1,0 +1,33 @@
+Acta — Sprint Review · Sprint 1
+Fecha: 16/05/2026
+Hora: 11:00 am
+Duración: ~1 hora
+Facilitador: Samuel Ladino — Scrum Master
+Asistentes: Isabella (PO), Samuel Ladino (SM), Miguel Ángel Castrillón, Juan Manuel (Mono), Julian Garcés, Juan Camilo
+
+1. Sprint Goal — ¿Se cumplió?
+El objetivo del sprint era diseñar e implementar los módulos principales del sistema AURA por rol: Login y Registro de Paciente, Dashboard Médico, Gestor de Citas, Catálogo de Insumos y configuración base del backend.
+El equipo cumplió con este objetivo en su totalidad. ✅
+
+2. Revisión de Historias de Usuario
+Durante la revisión se confirmó que todas las historias asignadas fueron completadas y validadas por el Product Owner. Juan Camilo entregó los módulos de login, registro, dashboard del paciente, solicitud de citas, historial y perfil del paciente. Julian Garcés finalizó el dashboard médico, historia clínica, formulación electrónica, órdenes de laboratorio, registro de signos vitales y alerta de alergias. Juan Manuel completó el dashboard del gestor de citas, los flujos de agendar, editar, cancelar y check-in de citas, además de la consulta de disponibilidad médica. Castrillón desarrolló el catálogo de insumos, el registro de entradas y despachos, las alertas de stock mínimo, la gestión de proveedores y el dashboard del administrador de almacén.
+En total se completaron 47 story points de 47, cumpliendo al 100% el compromiso del sprint.
+
+3. Demo Realizada
+Se mostraron todas las funcionalidades principales: login y registro de paciente con vinculación EPS, dashboard del paciente con citas y notificaciones, flujo unificado para solicitar, editar y cancelar citas, dashboard médico con agenda del día, historia clínica con diagnóstico CIE-10, formulación electrónica y órdenes de laboratorio, registro de signos vitales con alerta de alergias, dashboard del gestor de citas por sede y especialidad, check-in de paciente y consulta de disponibilidad médica, catálogo de insumos con entradas y despachos, alertas de stock mínimo y gestión de proveedores, y finalmente el dashboard del administrador de almacén.
+Todas las funcionalidades fueron aprobadas por el Product Owner. ✅
+
+4. Historias No Completadas
+No hubo historias pendientes. Todos los módulos fueron terminados dentro del sprint.
+
+5. Feedback del Product Owner
+Isabella consolidó la validación final de todos los mockups el 17/05/2026, confirmando consistencia visual y cumplimiento de los requisitos funcionales en cada módulo. Reconoció el avance ordenado del equipo y la efectividad de las validaciones constantes durante la semana.
+
+6. Resultado General
+El equipo cumplió con todos los entregables previstos, dejando listos los módulos principales para pruebas integradas en el siguiente sprint. El trabajo se realizó de manera colaborativa y con buena coordinación entre frontend, backend y validaciones del PO.
+
+7. Evidencia
+Se adjuntará la captura del tablero de GitHub Projects al cierre del sprint, mostrando todos los issues en la columna “Hecho”.
+
+📌 Elaborado por: Samuel Ladino — Scrum Master
+📌 Proyecto: AURA — Sistema de Gestión Hospitalaria · UAM 2026
